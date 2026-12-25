@@ -1,0 +1,20 @@
+# Recorded sounds in this game
+
+All were cut to the moments used, freed of rumble, evened out in loudness and encoded as AAC; other changes are named.
+
+- "Wind in trees, Lower Geyser Basin (Yellowstone sound library)" by National Park Service and MSU Acoustic Atlas, Public domain (https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm). https://www.nps.gov/yell/learn/photosmultimedia/sounds-soundscapes.htm Used for: bed_air.
+- "Bees.wav" by peachmaster (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/201613/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: bed_bees.
+- "WIND CROSSING REEDS - 2" by SamuelGremaud (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/411846/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: bed_meadow, bed_reeds.
+- "2012_6_14_1070_skylark.wav" by reinsamba (Freesound), CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/). https://freesound.org/s/159374/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: bed_skylark.
+- "Church Bell" by CosmicEmbers (Freesound), CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/). https://freesound.org/s/160689/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: bell.
+- "Eastern Bluebird, Manitoba, 9 May 2024" by Mary Krieger (iNaturalist), CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/). https://www.inaturalist.org/observations/214807302 , sound 1029535 Used for: bluebird.
+- "jacket zipping and rustling" by Ownederd (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/208689/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: cloth.
+- "Skinnjacka.wav" by Ryding (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/97167/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: cloth.
+- "rip of a rotten bough slowly, close up, cracking, H6.wav" by Bini_trns (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/354098/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: creak.
+- "GARDEN GATE" by PMBROWNE (Freesound), CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/). https://freesound.org/s/399677/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: latch.
+- "Doorbell Pull with pull Store Bell 02.wav" by maisonsonique (Freesound), CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/). https://freesound.org/s/196375/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: pull_bell.
+- "FX_Doorbell Pull without pull Store Bell 03.wav" by maisonsonique (Freesound), CC BY 3.0 (http://creativecommons.org/licenses/by/3.0/). https://freesound.org/s/196378/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: pull_bell.
+- "BELLMisc-NAVY_Ship?s time bells_CS_USC.wav" by SSE Library, University of Southern California, School of Cinematic Arts, CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://archive.org/download/SSE_Library_BELLS/MISC/BELLMisc-NAVY_Ship%3Fs%20time%20bells_CS_USC.wav Used for: ship_bell.
+- "footstepswetgrass.WAV" by stomachache (Freesound), CC0 (http://creativecommons.org/publicdomain/zero/1.0/). https://freesound.org/s/48248/ , by way of FSD50K, https://zenodo.org/records/4060432 Used for: step_grass.
+- "US Marine Band Introduction and Allegro (Ravel).opus" by Maurice Ravel; United States Marine Band (Grimsey, Santos, Gaims, Matayoshi, Wang, Tran, Vaughn), 27 March 2022, Public domain (https://commons.wikimedia.org/wiki/File:US_Marine_Band_Introduction_and_Allegro_(Ravel).opus). https://commons.wikimedia.org/wiki/File:US_Marine_Band_Introduction_and_Allegro_(Ravel).opus Used for: walk_light.
+- "Mendelssohn, Symphony No. 4 in A major, Op. 90 "Italian": III. Con moto moderato" by orchestra recorded for Musopen, Public domain (https://creativecommons.org/publicdomain/mark/1.0/). https://archive.org/details/MusopenCollectionAsFlac Used for: walk_meadow.
